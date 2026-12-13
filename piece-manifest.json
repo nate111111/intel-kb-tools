@@ -1,0 +1,176 @@
+{
+ "format": "intel-kb-piece-1",
+ "piece": "tools",
+ "code_commit": "628f05ebccce5e195b4e7b71ad857a609cfb5546",
+ "built": "2026-12-06T15:28:32",
+ "files": [
+  {
+   "path": "offline/mingit.zip",
+   "size": 52686313,
+   "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
+   "parts": [
+    {
+     "name": "offline/mingit.zip",
+     "size": 52686313,
+     "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28"
+    }
+   ]
+  },
+  {
+   "path": "offline/python-installer.exe",
+   "size": 26964224,
+   "sha256": "67b5635e80ea51072b87941312d00ec8927c4db9ba18938f7ad2d27b328b95fb",
+   "parts": [
+    {
+     "name": "offline/python-installer.exe",
+     "size": 26964224,
+     "sha256": "67b5635e80ea51072b87941312d00ec8927c4db9ba18938f7ad2d27b328b95fb"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/osv/osv-scalibr/PyPI/all.zip",
+   "size": 38536031,
+   "sha256": "d51c94c7a23927e528abcfb9a375d2d94e05be4d0361fbebc5333805744aab49",
+   "parts": [
+    {
+     "name": "offline/security/osv/osv-scalibr/PyPI/all.zip",
+     "size": 38536031,
+     "sha256": "d51c94c7a23927e528abcfb9a375d2d94e05be4d0361fbebc5333805744aab49"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/osv/osv-scanner.exe",
+   "size": 59462656,
+   "sha256": "7121dcf420aefbbf89a7f0050c4d3094e079ff93afd334dfc96f16b02ec85800",
+   "parts": [
+    {
+     "name": "offline/security/osv/osv-scanner.exe",
+     "size": 59462656,
+     "sha256": "7121dcf420aefbbf89a7f0050c4d3094e079ff93afd334dfc96f16b02ec85800"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/osv/osv-scanner.sha256",
+   "size": 178,
+   "sha256": "8eab40ab995f2f224d4bfb5177217b22786c648f0e51e4c15d6fc9a1698f14cb",
+   "parts": [
+    {
+     "name": "offline/security/osv/osv-scanner.sha256",
+     "size": 178,
+     "sha256": "8eab40ab995f2f224d4bfb5177217b22786c648f0e51e4c15d6fc9a1698f14cb"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/osv/osv-scanner/PyPI/all.zip",
+   "size": 38536031,
+   "sha256": "d51c94c7a23927e528abcfb9a375d2d94e05be4d0361fbebc5333805744aab49",
+   "parts": [
+    {
+     "name": "offline/security/osv/osv-scanner/PyPI/all.zip",
+     "size": 38536031,
+     "sha256": "d51c94c7a23927e528abcfb9a375d2d94e05be4d0361fbebc5333805744aab49"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/osv-report.txt",
+   "size": 545,
+   "sha256": "d9211f3455dd5c2dea80b37f040b0edbed311288f1f3ef67e5e6db6037d6f58e",
+   "parts": [
+    {
+     "name": "offline/security/osv-report.txt",
+     "size": 545,
+     "sha256": "d9211f3455dd5c2dea80b37f040b0edbed311288f1f3ef67e5e6db6037d6f58e"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/pip-audit.json",
+   "size": 9111,
+   "sha256": "2c87dc1c499a23b39bde0dedfb2649a884313976401f732c38811fc7d5582ae1",
+   "parts": [
+    {
+     "name": "offline/security/pip-audit.json",
+     "size": 9111,
+     "sha256": "2c87dc1c499a23b39bde0dedfb2649a884313976401f732c38811fc7d5582ae1"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/pip-audit.txt",
+   "size": 61,
+   "sha256": "3d8b5e5c161259ce9f9640ac7460b747a72cb0c978f496958a9cb20bff2c4cb6",
+   "parts": [
+    {
+     "name": "offline/security/pip-audit.txt",
+     "size": 61,
+     "sha256": "3d8b5e5c161259ce9f9640ac7460b747a72cb0c978f496958a9cb20bff2c4cb6"
+    }
+   ]
+  },
+  {
+   "path": "offline/security/sbom.cdx.json",
+   "size": 81446,
+   "sha256": "f6483aeb7b4327450014cf27826afbb88f23498cf4c589e84357c5439bc5057c",
+   "parts": [
+    {
+     "name": "offline/security/sbom.cdx.json",
+     "size": 81446,
+     "sha256": "f6483aeb7b4327450014cf27826afbb88f23498cf4c589e84357c5439bc5057c"
+    }
+   ]
+  },
+  {
+   "path": "offline/tools/WinSW-x64.exe",
+   "size": 18243033,
+   "sha256": "05b82d46ad331cc16bdc00de5c6332c1ef818df8ceefcd49c726553209b3a0da",
+   "parts": [
+    {
+     "name": "offline/tools/WinSW-x64.exe",
+     "size": 18243033,
+     "sha256": "05b82d46ad331cc16bdc00de5c6332c1ef818df8ceefcd49c726553209b3a0da"
+    }
+   ]
+  },
+  {
+   "path": "offline/vc_redist.x64.exe",
+   "size": 25635768,
+   "sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+   "parts": [
+    {
+     "name": "offline/vc_redist.x64.exe",
+     "size": 25635768,
+     "sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b"
+    }
+   ]
+  },
+  {
+   "path": "tests/data/import_kb/old-wiki/notes/briefing.docx",
+   "size": 36474,
+   "sha256": "6b9d2353e36d7b824d41a7f621dac076c7b17e6758d8f36cc3e0076b9d646168",
+   "parts": [
+    {
+     "name": "tests/data/import_kb/old-wiki/notes/briefing.docx",
+     "size": 36474,
+     "sha256": "6b9d2353e36d7b824d41a7f621dac076c7b17e6758d8f36cc3e0076b9d646168"
+    }
+   ]
+  },
+  {
+   "path": "docs/BRIEF.pdf",
+   "size": 1046529,
+   "sha256": "f8b58740200bda21af5d594079c7f2031c2ea5f3fec1c24cd9dd6e5cb805f76a",
+   "parts": [
+    {
+     "name": "docs/BRIEF.pdf",
+     "size": 1046529,
+     "sha256": "f8b58740200bda21af5d594079c7f2031c2ea5f3fec1c24cd9dd6e5cb805f76a"
+    }
+   ]
+  }
+ ]
+}
